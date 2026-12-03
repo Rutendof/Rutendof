@@ -24,41 +24,39 @@
 
 ## 🧭 The Pipeline
 
-Everything grows from raw data. Each branch is a stage of the pipeline, and the leaves are the projects that show it.
+Everything I do, from raw data to a finished product.
 
 ```mermaid
 flowchart TD
-    ROOT(["RAW DATA<br/>prices · camera traps · transactions"])
+    ROOT(["WHAT I DO<br/>raw data to working product"])
 
-    ROOT --> V["VALIDATE<br/>and clean"]
-    ROOT --> M["MODEL<br/>and evaluate"]
-    ROOT --> S["SERVE<br/>APIs and inference"]
-    ROOT --> I["INTERFACE<br/>dashboards and apps"]
+    ROOT --> D["DATA"]
+    ROOT --> M["MACHINE LEARNING"]
+    ROOT --> S["SOFTWARE"]
 
-    V --> V1["MarketLens"]
-    V --> V2["Customer Analysis"]
-    M --> M1["FaunaVision"]
-    M --> M2["AgriVision"]
-    M --> M3["Fraud Detection"]
-    S --> S1["FastAPI"]
-    S --> S2["Flask"]
-    S --> S3["ONNX"]
-    I --> I1["Nexora"]
-    I --> I2["Inventory System"]
+    D --> D1["Clean and validate<br/>messy records"]
+    D --> D2["Analyse with SQL<br/>and pandas"]
+    D --> D3["Build dashboards<br/>in Power BI and Excel"]
+
+    M --> M1["Train and evaluate<br/>models honestly"]
+    M --> M2["Classify images<br/>and detect fraud"]
+    M --> M3["Package models<br/>for use in apps"]
+
+    S --> S1["Design REST APIs<br/>with FastAPI and Flask"]
+    S --> S2["Build web apps<br/>with React and Next.js"]
+    S --> S3["Store data<br/>in PostgreSQL"]
 
     classDef root fill:#0F172A,stroke:#FBBF24,stroke-width:3px,color:#F8FAFC
-    classDef val  fill:#22D3EE,stroke:#22D3EE,color:#0F172A
+    classDef dat  fill:#22D3EE,stroke:#22D3EE,color:#0F172A
     classDef mod  fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
-    classDef srv  fill:#FBBF24,stroke:#FBBF24,color:#0F172A
-    classDef ui   fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
+    classDef sof  fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
     classDef leaf fill:#1E293B,stroke:#475569,color:#E2E8F0
 
     class ROOT root
-    class V val
+    class D dat
     class M mod
-    class S srv
-    class I ui
-    class V1,V2,M1,M2,M3,S1,S2,S3,I1,I2 leaf
+    class S sof
+    class D1,D2,D3,M1,M2,M3,S1,S2,S3 leaf
 ```
 
 <br />
