@@ -11,7 +11,7 @@
 ![Records](https://img.shields.io/badge/Records_Validated-1.44M-22D3EE?style=for-the-badge&labelColor=0F172A)
 ![Models](https://img.shields.io/badge/Focus-Data_%C2%B7_ML_%C2%B7_Software-8B5CF6?style=for-the-badge&labelColor=0F172A)
 
-**[🛠 What I do](#-what-i-do)** · **[🚀 Projects](#-featured-projects)** · **[🛤 Journey](#-the-journey)** · **[🧰 Stack](#-toolbelt)** · **[📞 Contact](#-get-in-touch)**
+**[🛠 What I do](#-what-i-do)** · **[🚀 Projects](#-featured-projects)** · **[🛤 Journey](#-the-journey)** · **[🔨 Build Log](#-the-build-log)** · **[🧰 Stack](#-toolbelt)** · **[📞 Contact](#-get-in-touch)**
 
 </div>
 
@@ -186,6 +186,24 @@ flowchart LR
     class Y3 c
     class Y4 d
 ```
+
+<img src="assets/rule.svg" alt="" width="100%" />
+
+## 🔨 The Build Log
+
+Every square is a day I shipped something. Public work only; most of my client and private projects do not show up here.
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/8B5CF6/Rutendof" alt="Rutendo's contribution calendar" width="100%" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com/?user=Rutendof&background=0F172A&ring=8B5CF6&fire=F43F5E&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FBBF24&sideLabels=22D3EE&dates=94A3B8&border=1E293B&hide_border=false" alt="Commit streak and total contributions" />
+
+</div>
+
+<br />
 
 <img src="assets/rule.svg" alt="" width="100%" />
 
