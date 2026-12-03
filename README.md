@@ -22,41 +22,34 @@
 
 <img src="assets/rule.svg" alt="" width="100%" />
 
-## 🧭 The Pipeline
-
-Everything I do, from raw data to a finished product.
+## 🛠 What I do
 
 ```mermaid
 flowchart TD
-    ROOT(["WHAT I DO<br/>raw data to working product"])
+    ME(["RUTENDO SIMANGO<br/>Data · ML · Software"])
 
-    ROOT --> D["DATA"]
-    ROOT --> M["MACHINE LEARNING"]
-    ROOT --> S["SOFTWARE"]
+    ME --> D["Data & Analytics<br/>SQL · Excel · Power BI"]
+    ME --> M["Machine Learning<br/>Vision · Prediction · Explainability"]
+    ME --> S["Software Engineering<br/>APIs · Web apps · Databases"]
 
-    D --> D1["Clean and validate<br/>messy records"]
-    D --> D2["Analyse with SQL<br/>and pandas"]
-    D --> D3["Build dashboards<br/>in Power BI and Excel"]
+    D --> D1["Pipelines with data-quality checks"]
+    D --> D2["Dashboards and reports"]
+    M --> M1["CNNs and fine-tuned vision models"]
+    M --> M2["Model comparison and calibration"]
+    S --> S1["FastAPI and Next.js platforms"]
+    S --> S2["Role-based access and workflows"]
 
-    M --> M1["Train and evaluate<br/>models honestly"]
-    M --> M2["Classify images<br/>and detect fraud"]
-    M --> M3["Package models<br/>for use in apps"]
-
-    S --> S1["Design REST APIs<br/>with FastAPI and Flask"]
-    S --> S2["Build web apps<br/>with React and Next.js"]
-    S --> S3["Store data<br/>in PostgreSQL"]
-
-    classDef root fill:#0F172A,stroke:#FBBF24,stroke-width:3px,color:#F8FAFC
-    classDef dat  fill:#22D3EE,stroke:#22D3EE,color:#0F172A
-    classDef mod  fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
-    classDef sof  fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
+    classDef core fill:#0F172A,stroke:#FBBF24,stroke-width:3px,color:#F8FAFC
+    classDef data fill:#22D3EE,stroke:#22D3EE,color:#0F172A
+    classDef ml   fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
+    classDef soft fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
     classDef leaf fill:#1E293B,stroke:#475569,color:#E2E8F0
 
-    class ROOT root
-    class D dat
-    class M mod
-    class S sof
-    class D1,D2,D3,M1,M2,M3,S1,S2,S3 leaf
+    class ME core
+    class D data
+    class M ml
+    class S soft
+    class D1,D2,M1,M2,S1,S2 leaf
 ```
 
 <br />
