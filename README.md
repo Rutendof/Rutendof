@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=260&color=0:0B1F26,50:0F766E,100:E4572E&text=Rutendo%20Simango&fontColor=FFF4E0&fontSize=58&fontAlignY=36&desc=From%20raw%20records%20to%20a%20screen%20people%20can%20use&descSize=20&descAlignY=58&animation=fadeIn" alt="Rutendo Simango: from raw records to a screen people can use" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=250&color=0:0B1F26,50:0F766E,100:E4572E&text=Rutendo%20Simango&fontColor=FFF4E0&fontSize=58&fontAlignY=36&desc=From%20raw%20records%20to%20a%20screen%20people%20can%20use&descSize=20&descAlignY=58&animation=fadeIn" alt="Rutendo Simango: from raw records to a screen people can use" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=E4572E&center=true&vCenter=true&width=820&lines=Turning+messy+data+into+decisions;Training+models+and+testing+them+honestly;Shipping+APIs%2C+dashboards+and+web+apps;Southern+African+data%2C+built+in+Harare" alt="Turning messy data into decisions. Training models and testing them honestly. Shipping APIs, dashboards and web apps." />
 
@@ -212,6 +212,6 @@ flowchart LR
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=slice&height=110&color=0:0B1F26,50:0F766E,100:E4572E&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:0B1F26,50:0F766E,100:E4572E&section=footer" alt="" />
 
 </div>
