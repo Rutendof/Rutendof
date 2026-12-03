@@ -11,7 +11,7 @@
 ![Records](https://img.shields.io/badge/Records_Validated-1.44M-22D3EE?style=for-the-badge&labelColor=0F172A)
 ![Models](https://img.shields.io/badge/Focus-Data_%C2%B7_ML_%C2%B7_Software-8B5CF6?style=for-the-badge&labelColor=0F172A)
 
-**[🧭 Pipeline](#-the-pipeline)** · **[🚀 Projects](#-featured-projects)** · **[🛤 Journey](#-the-journey)** · **[🧰 Stack](#-toolbelt)** · **[📞 Contact](#-get-in-touch)**
+**[🛠 What I do](#-what-i-do)** · **[🚀 Projects](#-featured-projects)** · **[🛤 Journey](#-the-journey)** · **[🧰 Stack](#-toolbelt)** · **[📞 Contact](#-get-in-touch)**
 
 </div>
 
