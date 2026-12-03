@@ -27,8 +27,8 @@
 Everything grows from raw data. Each branch is a stage of the pipeline, and the leaves are the projects that show it.
 
 ```mermaid
-flowchart TD
-    ROOT(["RAW DATA<br/>prices · camera traps · transactions"])
+flowchart LR
+    ROOT(["RAW DATA<br/>prices · camera traps<br/>transactions"])
 
     ROOT --> V["VALIDATE<br/>and clean"]
     ROOT --> M["MODEL<br/>and evaluate"]
