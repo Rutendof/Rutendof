@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=250&color=0:0B1F26,50:0F766E,100:E4572E&text=Rutendo%20Simango&fontColor=FFF4E0&fontSize=58&fontAlignY=36&desc=From%20raw%20records%20to%20a%20screen%20people%20can%20use&descSize=20&descAlignY=58&animation=fadeIn" alt="Rutendo Simango: from raw records to a screen people can use" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=250&color=0:4F46E5,50:A855F7,100:F43F5E&text=Rutendo%20Simango&fontColor=FFFFFF&fontSize=58&fontAlignY=36&desc=From%20raw%20records%20to%20a%20screen%20people%20can%20use&descSize=20&descAlignY=58&animation=fadeIn" alt="Rutendo Simango: from raw records to a screen people can use" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=E4572E&center=true&vCenter=true&width=820&lines=Turning+messy+data+into+decisions;Training+models+and+testing+them+honestly;Shipping+APIs%2C+dashboards+and+web+apps;Southern+African+data%2C+built+in+Harare" alt="Turning messy data into decisions. Training models and testing them honestly. Shipping APIs, dashboards and web apps." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=8B5CF6&center=true&vCenter=true&width=820&lines=Turning+messy+data+into+decisions;Training+models+and+testing+them+honestly;Shipping+APIs%2C+dashboards+and+web+apps;Southern+African+data%2C+built+in+Harare" alt="Turning messy data into decisions. Training models and testing them honestly. Shipping APIs, dashboards and web apps." />
 
 <br />
 
-![Based](https://img.shields.io/badge/Based-Harare,_Zimbabwe-E4572E?style=for-the-badge&labelColor=0B1F26)
-![Degree](https://img.shields.io/badge/BSc_Hons-Data_Science-0F766E?style=for-the-badge&labelColor=0B1F26)
-![Experience](https://img.shields.io/badge/Experience-3%2B_Years-F2A541?style=for-the-badge&labelColor=0B1F26)
-![Records](https://img.shields.io/badge/Records_Validated-1.44M-2FA59B?style=for-the-badge&labelColor=0B1F26)
-![Models](https://img.shields.io/badge/Focus-Data_%C2%B7_ML_%C2%B7_Software-8B5CF6?style=for-the-badge&labelColor=0B1F26)
+![Based](https://img.shields.io/badge/Based-Harare,_Zimbabwe-F43F5E?style=for-the-badge&labelColor=0F172A)
+![Degree](https://img.shields.io/badge/BSc_Hons-Data_Science-0891B2?style=for-the-badge&labelColor=0F172A)
+![Experience](https://img.shields.io/badge/Experience-3%2B_Years-FBBF24?style=for-the-badge&labelColor=0F172A)
+![Records](https://img.shields.io/badge/Records_Validated-1.44M-22D3EE?style=for-the-badge&labelColor=0F172A)
+![Models](https://img.shields.io/badge/Focus-Data_%C2%B7_ML_%C2%B7_Software-8B5CF6?style=for-the-badge&labelColor=0F172A)
 
 **[🧭 Pipeline](#-the-pipeline)** · **[🚀 Projects](#-featured-projects)** · **[🛤 Journey](#-the-journey)** · **[🧰 Stack](#-toolbelt)** · **[📞 Contact](#-get-in-touch)**
 
@@ -18,6 +18,7 @@
 
 <br />
 
+> [!NOTE]
 > I'm **Rutendo Simango**, a **data scientist and software developer** from **Harare, Zimbabwe**. I build the whole chain: the data pipeline, the model, the API and the screen a person actually uses. I started as a data analyst, I like working with Southern African data, and every project I publish says plainly where it falls short.
 
 <br />
@@ -33,11 +34,11 @@ flowchart LR
     C --> D["SERVE<br/>APIs and inference<br/><i>FastAPI · Flask · ONNX</i>"]
     D --> E["INTERFACE<br/>dashboards and apps<br/><i>Nexora · Inventory</i>"]
 
-    classDef raw   fill:#0B1F26,stroke:#F2A541,stroke-width:2px,color:#FFF4E0
-    classDef val   fill:#0F766E,stroke:#0F766E,color:#FFFFFF
+    classDef raw   fill:#0F172A,stroke:#FBBF24,stroke-width:2px,color:#F8FAFC
+    classDef val   fill:#22D3EE,stroke:#22D3EE,color:#0F172A
     classDef mod   fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
-    classDef srv   fill:#F2A541,stroke:#F2A541,color:#0B1F26
-    classDef ui    fill:#E4572E,stroke:#E4572E,color:#FFFFFF
+    classDef srv   fill:#FBBF24,stroke:#FBBF24,color:#0F172A
+    classDef ui    fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
 
     class A raw
     class B val
@@ -48,7 +49,7 @@ flowchart LR
 
 <br />
 
-### ![Data](https://img.shields.io/badge/01-Data_Foundations-0F766E?style=for-the-badge&labelColor=0B1F26)
+### ![Data](https://img.shields.io/badge/01-Data_Foundations-0891B2?style=for-the-badge&labelColor=0F172A)
 
 Records are only useful once someone has checked them.
 
@@ -56,15 +57,15 @@ Records are only useful once someone has checked them.
 * 🧮 **SQL and spreadsheet analysis** of customers, sales and seasonality
 * 📊 **Dashboards** in Power BI and Excel that start from the business question
 
-![SQL](https://img.shields.io/badge/SQL-0F766E?style=flat-square)
-![pandas](https://img.shields.io/badge/pandas-0F766E?style=flat-square&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-0F766E?style=flat-square&logo=powerbi&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-0F766E?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-0F766E?style=flat-square&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0891B2?style=flat-square)
+![pandas](https://img.shields.io/badge/pandas-0891B2?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-0891B2?style=flat-square&logo=powerbi&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0891B2?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-0891B2?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 <br />
 
-### ![ML](https://img.shields.io/badge/02-Machine_Learning-8B5CF6?style=for-the-badge&labelColor=0B1F26)
+### ![ML](https://img.shields.io/badge/02-Machine_Learning-8B5CF6?style=for-the-badge&labelColor=0F172A)
 
 Models I can explain, tested on data they have not seen.
 
@@ -80,7 +81,7 @@ Models I can explain, tested on data they have not seen.
 
 <br />
 
-### ![Software](https://img.shields.io/badge/03-Product_Engineering-E4572E?style=for-the-badge&labelColor=0B1F26)
+### ![Software](https://img.shields.io/badge/03-Product_Engineering-F43F5E?style=for-the-badge&labelColor=0F172A)
 
 Software that other people can open and use.
 
@@ -88,11 +89,11 @@ Software that other people can open and use.
 * 🖥 **Web apps** in React and Next.js with TypeScript and Tailwind
 * 🔐 **Role-based access, workflow state machines and anomaly detection** in an operations platform
 
-![FastAPI](https://img.shields.io/badge/FastAPI-E4572E?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-E4572E?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-E4572E?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-E4572E?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E4572E?style=flat-square&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-F43F5E?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-F43F5E?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-F43F5E?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-F43F5E?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F43F5E?style=flat-square&logo=postgresql&logoColor=white)
 
 <br />
 
@@ -106,7 +107,7 @@ Software that other people can open and use.
 
 **[Nexora](https://github.com/Rutendof/Nexora)** · [live demo](https://nexora-one-khaki.vercel.app)<br />
 Requests are triaged, routed and assigned as they arrive, with role-based access, a workflow state machine and anomaly detection.<br />
-![Stage](https://img.shields.io/badge/Stage-Interface-E4572E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_Next.js-0B1F26?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Interface-F43F5E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_Next.js-0F172A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -115,7 +116,7 @@ Requests are triaged, routed and assigned as they arrive, with role-based access
 
 **[MarketLens](https://github.com/Rutendof/marketlens)**<br />
 Food prices from FAOSTAT and WFP: 886,061 and 555,050 records validated, with quality reports, an API and a dashboard.<br />
-![Stage](https://img.shields.io/badge/Stage-Validate-0F766E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_PostgreSQL-0B1F26?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Validate-0891B2?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_PostgreSQL-0F172A?style=flat-square)
 
 </td>
 </tr>
@@ -126,7 +127,7 @@ Food prices from FAOSTAT and WFP: 886,061 and 555,050 records validated, with qu
 
 **[FaunaVision](https://github.com/Rutendof/faunavision)**<br />
 Telling lookalike Southern African species apart from camera-trap photos, tested on reserves the model never saw.<br />
-![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/PyTorch_·_ONNX-0B1F26?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/PyTorch_·_ONNX-0F172A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -135,7 +136,7 @@ Telling lookalike Southern African species apart from camera-trap photos, tested
 
 **[Inventory Management System](https://github.com/Rutendof/Inventory-Management-system)**<br />
 Products, CSV bulk import, low-stock alerts and live profit tracking in one dashboard.<br />
-![Stage](https://img.shields.io/badge/Stage-Interface-E4572E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_React-0B1F26?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Interface-F43F5E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_React-0F172A?style=flat-square)
 
 </td>
 </tr>
@@ -146,7 +147,7 @@ Products, CSV bulk import, low-stock alerts and live profit tracking in one dash
 
 **[Credit Card Fraud Detection](https://github.com/Rutendof/Credit-Card-Fraud-Detection)**<br />
 Four classifiers compared on 568,630 transactions, with a web form and a Power BI report. The write-up is upfront that the dataset is easy.<br />
-![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/scikit--learn_·_Flask-0B1F26?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/scikit--learn_·_Flask-0F172A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -155,7 +156,7 @@ Four classifiers compared on 568,630 transactions, with a web form and a Power B
 
 **[Customer Purchase Analysis](https://github.com/Rutendof/Customer-Analysis)**<br />
 SQL questions about a music store's customers, genres and revenue by country, answered in Power BI.<br />
-![Stage](https://img.shields.io/badge/Stage-Validate-0F766E?style=flat-square) ![Stack](https://img.shields.io/badge/MySQL_·_Power_BI-0B1F26?style=flat-square)
+![Stage](https://img.shields.io/badge/Stage-Validate-0891B2?style=flat-square) ![Stack](https://img.shields.io/badge/MySQL_·_Power_BI-0F172A?style=flat-square)
 
 </td>
 </tr>
@@ -171,10 +172,10 @@ flowchart LR
     Y2 --> Y3["2026<br/>Software developer<br/>web platforms"]
     Y3 --> Y4["NOW<br/>Data + ML + software<br/>end to end"]
 
-    classDef a fill:#0F766E,stroke:#0F766E,color:#FFFFFF
-    classDef b fill:#F2A541,stroke:#F2A541,color:#0B1F26
-    classDef c fill:#E4572E,stroke:#E4572E,color:#FFFFFF
-    classDef d fill:#0B1F26,stroke:#F2A541,stroke-width:2px,color:#FFF4E0
+    classDef a fill:#22D3EE,stroke:#22D3EE,color:#0F172A
+    classDef b fill:#FBBF24,stroke:#FBBF24,color:#0F172A
+    classDef c fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
+    classDef d fill:#0F172A,stroke:#FBBF24,stroke-width:2px,color:#F8FAFC
     class Y1 a
     class Y2 b
     class Y3 c
@@ -208,10 +209,10 @@ flowchart LR
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rutendo--simango--portfolio.vercel.app-E4572E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1F26)](https://rutendo-simango-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rutendo--simango--portfolio.vercel.app-F43F5E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A)](https://rutendo-simango-portfolio.vercel.app/)
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:0B1F26,50:0F766E,100:E4572E&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=70&color=0:4F46E5,50:A855F7,100:F43F5E&section=footer" alt="" />
 
 </div>
