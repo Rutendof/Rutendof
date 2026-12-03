@@ -34,18 +34,18 @@
 
 ```mermaid
 flowchart TD
-    ME(["RUTENDO SIMANGO<br/>Data · ML · Software"])
+    ME(["RUTENDO SIMANGO"])
 
-    ME --> D["Data & Analytics<br/>SQL · Excel · Power BI"]
-    ME --> M["Machine Learning<br/>Vision · Prediction · Explainability"]
-    ME --> S["Software Engineering<br/>APIs · Web apps · Databases"]
+    ME --> D["Data and Analytics"]
+    ME --> M["Machine Learning"]
+    ME --> S["Software Engineering"]
 
-    D --> D1["Pipelines with data-quality checks"]
-    D --> D2["Dashboards and reports"]
-    M --> M1["CNNs and fine-tuned vision models"]
-    M --> M2["Model comparison and calibration"]
-    S --> S1["FastAPI and Next.js platforms"]
-    S --> S2["Role-based access and workflows"]
+    D --> D1["Validated pipelines"]
+    D --> D2["Dashboards"]
+    M --> M1["Vision models"]
+    M --> M2["Honest evaluation"]
+    S --> S1["APIs and web apps"]
+    S --> S2["Access control and workflows"]
 
     classDef core fill:#1A0B3B,stroke:#06B6D4,stroke-width:3px,color:#FFFFFF
     classDef data fill:#0057FF,stroke:#0057FF,color:#FFFFFF
@@ -116,7 +116,7 @@ Full-stack applications that other people can use.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rutendof/Nexora"><img src="https://raw.githubusercontent.com/Rutendof/Nexora/main/docs/screenshots/dashboard.png" alt="Nexora dashboard" /></a>
+<a href="https://github.com/Rutendof/Nexora"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/nexora.png" alt="Nexora dashboard" /></a>
 
 **[Nexora](https://github.com/Rutendof/Nexora)** · [live demo](https://nexora-one-khaki.vercel.app)<br />
 An operations platform that triages, routes and assigns requests the moment they arrive, with role-based access, a workflow state machine and anomaly detection.<br />
@@ -125,7 +125,7 @@ An operations platform that triages, routes and assigns requests the moment they
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rutendof/marketlens"><img src="https://raw.githubusercontent.com/Rutendof/marketlens/main/docs/screenshots/overview.png" alt="MarketLens overview" /></a>
+<a href="https://github.com/Rutendof/marketlens"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/marketlens.png" alt="MarketLens overview" /></a>
 
 **[MarketLens](https://github.com/Rutendof/marketlens)**<br />
 A food-price platform: validated imports of 886,061 FAOSTAT and 555,050 WFP price records, quality reports, a price-history API and an analysis dashboard.<br />
@@ -136,7 +136,7 @@ A food-price platform: validated imports of 886,061 FAOSTAT and 555,050 WFP pric
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rutendof/faunavision"><img src="https://raw.githubusercontent.com/Rutendof/faunavision/main/reports/img/cover.jpg" alt="FaunaVision camera-trap frame" /></a>
+<a href="https://github.com/Rutendof/faunavision"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/faunavision.png" alt="FaunaVision camera-trap frame" /></a>
 
 **[FaunaVision](https://github.com/Rutendof/faunavision)**<br />
 Fine-grained recognition of lookalike Southern African species from camera-trap photos, with explanations of why one species and not its nearest lookalike.<br />
@@ -145,7 +145,7 @@ Fine-grained recognition of lookalike Southern African species from camera-trap 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rutendof/Inventory-Management-system"><img src="https://raw.githubusercontent.com/Rutendof/Inventory-Management-system/main/docs/screenshots/dashboard.png" alt="Inventory dashboard" /></a>
+<a href="https://github.com/Rutendof/Inventory-Management-system"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/inventory.png" alt="Inventory dashboard" /></a>
 
 **[Inventory Management System](https://github.com/Rutendof/Inventory-Management-system)**<br />
 A full-stack inventory app with CSV bulk import, stock alerts and live profit tracking.<br />
@@ -156,7 +156,7 @@ A full-stack inventory app with CSV bulk import, stock alerts and live profit tr
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="https://raw.githubusercontent.com/Rutendof/Credit-Card-Fraud-Detection/main/docs/web-form.png" alt="Fraud detection web form" /></a>
+<a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/fraud.png" alt="Fraud detection web form" /></a>
 
 **[Credit Card Fraud Detection](https://github.com/Rutendof/Credit-Card-Fraud-Detection)**<br />
 Four classifiers compared on 568,630 transactions, with a Flask form and a Power BI report. The README is upfront that the dataset is balanced and easy.<br />
@@ -165,7 +165,7 @@ Four classifiers compared on 568,630 transactions, with a Flask form and a Power
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Rutendof/Customer-Analysis"><img src="https://raw.githubusercontent.com/Rutendof/Customer-Analysis/main/docs/powerbi-dashboard.png" alt="Customer analysis Power BI dashboard" /></a>
+<a href="https://github.com/Rutendof/Customer-Analysis"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/customer.png" alt="Customer analysis Power BI dashboard" /></a>
 
 **[Customer Purchase Analysis](https://github.com/Rutendof/Customer-Analysis)**<br />
 SQL analysis of a music store's customers, genres and revenue by country, visualised in Power BI.<br />
