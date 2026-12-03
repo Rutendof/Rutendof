@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Rutendo Simango: data scientist, ML engineer and software developer, Harare, Zimbabwe" width="100%" />
+<img src="assets/hero-v2.svg" alt="Rutendo Simango: data scientist, ML engineer and software developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1100&color=8B5CF6&center=true&vCenter=true&width=820&lines=Data+Scientist;Machine+Learning+Engineer;Full-Stack+Software+Developer;Based+in+Harare%2C+Zimbabwe" alt="Data Scientist, Machine Learning Engineer, Full-Stack Software Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1100&color=8B5CF6&center=true&vCenter=true&width=820&lines=Data+Scientist;Machine+Learning+Engineer;Full-Stack+Software+Developer" alt="Data Scientist, Machine Learning Engineer, Full-Stack Software Developer" />
 
 <br />
 
-![Based](https://img.shields.io/badge/Based-Harare,_Zimbabwe-F43F5E?style=for-the-badge&labelColor=0F172A)
 ![Degree](https://img.shields.io/badge/BSc_Hons-Data_Science-0891B2?style=for-the-badge&labelColor=0F172A)
 ![Experience](https://img.shields.io/badge/Experience-3%2B_Years-FBBF24?style=for-the-badge&labelColor=0F172A)
 ![Records](https://img.shields.io/badge/Records_Validated-1.44M-22D3EE?style=for-the-badge&labelColor=0F172A)
@@ -19,7 +18,7 @@
 <br />
 
 > [!NOTE]
-> I'm **Rutendo Simango**, a **data scientist and software developer** from **Harare, Zimbabwe**. I build the whole chain: the data pipeline, the model, the API and the screen a person actually uses. I started as a data analyst, I like working with Southern African data, and every project I publish says plainly where it falls short.
+> I'm **Rutendo Simango**, a **data scientist and software developer**. I build the whole chain: the data pipeline, the model, the API and the screen a person actually uses. I started as a data analyst, I like real-world data, from food prices to wildlife, and every project I publish says plainly where it falls short.
 
 <img src="assets/rule.svg" alt="" width="100%" />
 
@@ -126,7 +125,7 @@ Food prices from FAOSTAT and WFP: 886,061 and 555,050 records validated, with qu
 <a href="https://github.com/Rutendof/faunavision"><img src="assets/faunavision.png" alt="Infrared camera-trap photo of a rhinoceros" /></a>
 
 **[FaunaVision](https://github.com/Rutendof/faunavision)**<br />
-Telling lookalike Southern African species apart from camera-trap photos, tested on reserves the model never saw.<br />
+Telling lookalike wildlife species apart from camera-trap photos, tested on reserves the model never saw.<br />
 ![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/PyTorch_·_ONNX-0F172A?style=flat-square)
 
 </td>
