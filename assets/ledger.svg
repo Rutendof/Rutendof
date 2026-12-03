@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 180" width="1280" height="180" role="img" aria-label="Observations: 1.44 million food-price records validated, 129 thousand camera-trap sequences triaged, 20.6 thousand leaf images in 15 conditions, 568 thousand card transactions compared">
+<style>
+.n{font:700 54px Georgia,'Times New Roman',serif;fill:#2F5D3A}
+.l{font:italic 400 17px Georgia,'Times New Roman',serif;fill:#1F2A24}
+.s{font:600 11px Georgia,'Times New Roman',serif;letter-spacing:3px;fill:#B5532A}
+.k{font:700 12px Georgia,'Times New Roman',serif;letter-spacing:5px;fill:#1F2A24}
+</style>
+<rect width="1280" height="180" fill="#F3ECDD"/>
+<line x1="40" y1="14" x2="1240" y2="14" stroke="#1F2A24" stroke-width="2"/><line x1="40" y1="19" x2="1240" y2="19" stroke="#1F2A24" stroke-width=".7"/>
+<text class="k" x="70" y="36">OBSERVATIONS</text>
+<text class="n" x="70" y="96">1.44M</text><text class="l" x="70" y="126">food-price records validated</text><text class="s" x="70" y="150">MARKETLENS</text>
+<text class="n" x="365" y="96">129K</text><text class="l" x="365" y="126">camera-trap sequences triaged</text><text class="s" x="365" y="150">FAUNAVISION</text>
+<line x1="341" y1="40" x2="341" y2="146" stroke="#1F2A24" stroke-width=".8" opacity=".5"/>
+<text class="n" x="660" y="96">20.6K</text><text class="l" x="660" y="126">leaf images in 15 conditions</text><text class="s" x="660" y="150">AGRIVISION</text>
+<line x1="636" y1="40" x2="636" y2="146" stroke="#1F2A24" stroke-width=".8" opacity=".5"/>
+<text class="n" x="955" y="96">568K</text><text class="l" x="955" y="126">card transactions compared</text><text class="s" x="955" y="150">FRAUD DETECTION</text>
+<line x1="931" y1="40" x2="931" y2="146" stroke="#1F2A24" stroke-width=".8" opacity=".5"/>
+
+<line x1="40" y1="166" x2="1240" y2="166" stroke="#1F2A24" stroke-width=".7"/><line x1="40" y1="171" x2="1240" y2="171" stroke="#1F2A24" stroke-width="2"/>
+</svg>

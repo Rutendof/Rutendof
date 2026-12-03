@@ -1,133 +1,165 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Rutendo Simango: data scientist, machine learning engineer and software developer from Harare, Zimbabwe" width="100%" />
+<img src="assets/cover.svg" alt="Field notes of Rutendo Simango: data scientist, machine learning engineer and software developer from Harare, Zimbabwe" width="100%" />
 
-<br />
-
-**[Selected work](#selected-work)** &nbsp;·&nbsp; **[Toolbelt](#toolbelt)** &nbsp;·&nbsp; **[How I work](#how-i-work)** &nbsp;·&nbsp; **[Say hello](#say-hello)**
+**[I · Specimens](#specimens)** &nbsp;&nbsp; **[II · Instruments](#instruments)** &nbsp;&nbsp; **[III · Method](#method)** &nbsp;&nbsp; **[IV · Correspondence](#correspondence)**
 
 </div>
 
 <br />
 
-```python
-rutendo = {
-    "role":       "Data scientist and software developer",
-    "based_in":   "Harare, Zimbabwe",
-    "degree":     "BSc (Hons) Data Science, University of Zimbabwe",
-    "started_as": "data analyst",
-    "builds":     ["APIs", "dashboards", "vision models"],
-    "data_from":  ["wildlife", "food prices", "agriculture"],
-    "principle":  "say how far a result can be trusted",
-}
-```
+> I am a data scientist and software developer. I started as a data analyst and now build the whole chain: the data pipeline, the model, the API and the screen a person actually uses. These are my working notes: what each project looked at, how it was built, and where it falls short.
 
-<img src="assets/stats.svg" alt="1.44 million food-price records validated, 129 thousand camera-trap sequences triaged, 20.6 thousand leaf images in 15 conditions, 568 thousand card transactions compared" width="100%" />
+<img src="assets/ledger.svg" alt="Observations: 1.44 million food-price records validated, 129 thousand camera-trap sequences triaged, 20.6 thousand leaf images in 15 conditions, 568 thousand card transactions compared" width="100%" />
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<br />
 
-## Selected work
+<img src="assets/ch1.svg" alt="I. Specimens" width="100%" />
 
-Six projects, from raw data to a screen someone can use. Each repository lists what it does well and where it falls short.
+<a id="specimens"></a>
 
 <table>
 <tr>
-<td width="40%" valign="top"><a href="https://github.com/Rutendof/Nexora"><img src="assets/nexora.png" alt="Nexora operations dashboard" /></a></td>
-<td width="60%" valign="top">
+<td width="42%" valign="top"><a href="https://github.com/Rutendof/Nexora"><img src="assets/nexora.png" alt="Nexora operations dashboard" /></a></td>
+<td width="58%" valign="top">
+
+**PLATE I**
 
 ### [Nexora](https://github.com/Rutendof/Nexora) &nbsp;·&nbsp; [live demo](https://nexora-one-khaki.vercel.app)
-Requests arrive, get triaged, routed and assigned, and the numbers flag themselves when they move. Role-based access, a real workflow state machine and anomaly detection.
+*Requests arrive, are triaged, routed and assigned, and the numbers flag themselves when they move.*
+
+**Habitat** &nbsp;a demo workspace of 429 requests<br />
+**Method** &nbsp;rule-based triage, balanced assignment, role-based access, a workflow state machine, anomaly detection<br />
+**Caveat** &nbsp;the demo data is synthetic.
 
 `FastAPI` `PostgreSQL` `Next.js` `TypeScript`
 
 </td>
 </tr>
 <tr>
-<td width="40%" valign="top"><a href="https://github.com/Rutendof/marketlens"><img src="assets/marketlens.png" alt="MarketLens food price overview" /></a></td>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
+
+**PLATE II**
 
 ### [MarketLens](https://github.com/Rutendof/marketlens)
-Food prices from public FAOSTAT and WFP data. 886,061 and 555,050 records are imported with validation and quality reports, then served through an API to an analysis dashboard.
+*Food prices from public sources, checked before anyone reads a chart.*
+
+**Habitat** &nbsp;886,061 FAOSTAT and 555,050 WFP price records<br />
+**Method** &nbsp;validated imports with quality reports, a price-history API, an analysis dashboard<br />
+**Caveat** &nbsp;gaps in the source series are shown on the charts, not smoothed over.
 
 `FastAPI` `PostgreSQL` `Next.js` `Power BI`
 
 </td>
+<td width="42%" valign="top"><a href="https://github.com/Rutendof/marketlens"><img src="assets/marketlens.png" alt="MarketLens food price overview" /></a></td>
 </tr>
 <tr>
-<td width="40%" valign="top"><a href="https://github.com/Rutendof/faunavision"><img src="assets/faunavision.png" alt="Infrared camera-trap photo of a rhinoceros" /></a></td>
-<td width="60%" valign="top">
+<td width="42%" valign="top"><a href="https://github.com/Rutendof/faunavision"><img src="assets/faunavision.png" alt="Infrared camera-trap photo of a rhinoceros" /></a></td>
+<td width="58%" valign="top">
+
+**PLATE III**
 
 ### [FaunaVision](https://github.com/Rutendof/faunavision)
-Is it a white rhino or a black rhino? Fine-grained recognition of lookalike Southern African species from camera-trap photos, with a detector that drops empty frames first. The README shows where the model still struggles.
+*Is it a white rhino or a black rhino? Recognising lookalike Southern African species from camera-trap photos.*
+
+**Habitat** &nbsp;Snapshot Safari camera traps, tested on three reserves never seen in training<br />
+**Method** &nbsp;a detector that drops empty frames, a DINOv2 baseline, contrastive explanations, an ONNX inference API<br />
+**Caveat** &nbsp;the baseline tells white from black rhino apart only 55% of the time (29 test images).
 
 `PyTorch` `ONNX` `FastAPI`
 
 </td>
 </tr>
 <tr>
-<td width="40%" valign="top"><a href="https://github.com/Rutendof/Inventory-Management-system"><img src="assets/inventory.png" alt="Inventory dashboard with revenue, profit and stock alerts" /></a></td>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
+
+**PLATE IV**
 
 ### [Inventory Management System](https://github.com/Rutendof/Inventory-Management-system)
-Products, CSV bulk import, low-stock alerts and live profit tracking in one dashboard.
+*Products, stock and profit in one place.*
+
+**Habitat** &nbsp;product lists imported from CSV<br />
+**Method** &nbsp;bulk import, low-stock alerts, live profit tracking<br />
+**Caveat** &nbsp;the login screen is a demo and products are held in memory.
 
 `FastAPI` `React` `pandas`
 
 </td>
+<td width="42%" valign="top"><a href="https://github.com/Rutendof/Inventory-Management-system"><img src="assets/inventory.png" alt="Inventory dashboard with revenue, profit and stock alerts" /></a></td>
 </tr>
 <tr>
-<td width="40%" valign="top"><a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="assets/fraud.png" alt="Credit card fraud detection web form" /></a></td>
-<td width="60%" valign="top">
+<td width="42%" valign="top"><a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="assets/fraud.png" alt="Credit card fraud detection web form" /></a></td>
+<td width="58%" valign="top">
+
+**PLATE V**
 
 ### [Credit Card Fraud Detection](https://github.com/Rutendof/Credit-Card-Fraud-Detection)
-Four classifiers compared on 568,630 transactions, with a Flask form and a Power BI report. The write-up is upfront that this dataset is balanced and therefore easy.
+*Four classifiers compared, with a web form to try the model.*
+
+**Habitat** &nbsp;568,630 card transactions<br />
+**Method** &nbsp;logistic regression, random forest, XGBoost and an ensemble, a Flask form, a Power BI report<br />
+**Caveat** &nbsp;the data is balanced and clean, so near-perfect scores say little about real-world fraud.
 
 `scikit-learn` `XGBoost` `Flask` `Power BI`
 
 </td>
 </tr>
 <tr>
-<td width="40%" valign="top"><a href="https://github.com/Rutendof/Customer-Analysis"><img src="assets/customer.png" alt="Power BI dashboard of customer purchases" /></a></td>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
+
+**PLATE VI**
 
 ### [Customer Purchase Analysis](https://github.com/Rutendof/Customer-Analysis)
-SQL questions about a music store's customers, genres, seasons and revenue by country, answered and visualised in Power BI.
+*Who buys, what they buy and when.*
+
+**Habitat** &nbsp;the Chinook sample music-store database<br />
+**Method** &nbsp;SQL queries on customers, genres, seasons and revenue by country, visualised in Power BI<br />
+**Caveat** &nbsp;it is a sample database, not a real business.
 
 `MySQL` `Power BI`
 
 </td>
+<td width="42%" valign="top"><a href="https://github.com/Rutendof/Customer-Analysis"><img src="assets/customer.png" alt="Power BI dashboard of customer purchases" /></a></td>
 </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<br />
 
-## Toolbelt
+<img src="assets/ch2.svg" alt="II. Instruments" width="100%" />
+
+<a id="instruments"></a>
 
 | | |
 |:--|:--|
-| **Languages** | <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>SQL</kbd> |
-| **Data and BI** | <kbd>pandas</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Excel</kbd> <kbd>MySQL</kbd> <kbd>PostgreSQL</kbd> |
-| **Machine learning** | <kbd>scikit-learn</kbd> <kbd>XGBoost</kbd> <kbd>TensorFlow</kbd> <kbd>PyTorch</kbd> <kbd>ONNX</kbd> |
-| **Back end** | <kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>SQLAlchemy</kbd> |
-| **Front end** | <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind CSS</kbd> |
-| **Practice** | <kbd>Git</kbd> <kbd>pull requests</kbd> <kbd>automated tests</kbd> <kbd>Docker</kbd> |
+| *Languages* | Python, TypeScript, JavaScript, SQL |
+| *Data and BI* | pandas, Power BI, DAX, Excel, MySQL, PostgreSQL |
+| *Machine learning* | scikit-learn, XGBoost, TensorFlow, PyTorch, ONNX |
+| *Back end* | FastAPI, Flask, SQLAlchemy |
+| *Front end* | React, Next.js, Tailwind CSS |
+| *Practice* | Git, pull requests, automated tests, Docker |
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<br />
 
-## How I work
+<img src="assets/ch3.svg" alt="III. Method" width="100%" />
+
+<a id="method"></a>
 
 1. **Test on data the model has not seen**, then quote the headline number.
-2. **Write the limits down.** Easy datasets, small samples and prototypes are labelled as such in each README.
+2. **Write the caveat down.** Every plate above has one, and so does every README.
 3. **Explain it plainly** first, with the technical detail underneath.
 4. **Ship in small, reviewed changes.**
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<br />
 
-## Say hello
+<img src="assets/ch4.svg" alt="IV. Correspondence" width="100%" />
+
+<a id="correspondence"></a>
 
 <div align="center">
 
 **[rutendo-simango-portfolio.vercel.app](https://rutendo-simango-portfolio.vercel.app/)**
+
+<br />
 
 <img src="assets/footer.svg" alt="" width="100%" />
 
