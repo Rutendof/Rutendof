@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Rutendo Simango: data scientist, machine learning engineer, software developer, Harare, Zimbabwe">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#091A20"/><stop offset="0.6" stop-color="#103840"/><stop offset="1" stop-color="#1B5560"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7C15C"/><stop offset="1" stop-color="#E4572E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2A541" stop-opacity="0.45"/><stop offset="1" stop-color="#F2A541" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .name{font:800 56px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#F4E9D8;letter-spacing:1px}
+      .role{font:600 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#F2A541}
+      .meta{font:500 16px Consolas,'Courier New',monospace;fill:#8FB8B4}
+      .line{fill:none;stroke:#F4E9D8;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3.2s ease-out .4s forwards}
+      .dot{fill:#F4E9D8;opacity:0;animation:pop .4s ease-out forwards}
+      .sunpulse{transform-origin:1010px 215px;animation:pulse 5s ease-in-out infinite}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes pop{to{opacity:1}}
+      @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+    </style>
+  </defs>
+  <rect width="1280" height="340" fill="url(#sky)"/>
+  <circle class="sunpulse" cx="1010" cy="215" r="170" fill="url(#glow)"/>
+  <circle cx="1010" cy="215" r="88" fill="url(#sun)"/>
+  <path d="M0 270 C140 240 260 262 400 250 C560 236 640 276 800 262 C940 250 1060 238 1280 262 L1280 340 L0 340Z" fill="#0C2C33"/>
+  <path d="M0 300 C180 280 300 306 470 292 C640 278 760 312 940 296 C1080 284 1180 292 1280 298 L1280 340 L0 340Z" fill="#081C22"/>
+  <!-- acacia -->
+  <g fill="#050F13">
+    <path d="M1152 300 C1150 270 1156 250 1166 232 L1172 232 C1166 252 1162 272 1166 300Z"/>
+    <ellipse cx="1170" cy="226" rx="62" ry="13"/>
+    <ellipse cx="1138" cy="238" rx="34" ry="8"/>
+    <ellipse cx="1206" cy="236" rx="30" ry="8"/>
+  </g>
+  <!-- rising data line -->
+  <polyline class="line" points="60,296 170,286 280,292 390,268 500,276 610,246 720,252 830,214 940,196 1010,150"/>
+  <g>
+    <circle class="dot" style="animation-delay:.9s" cx="280" cy="292" r="5"/>
+    <circle class="dot" style="animation-delay:1.5s" cx="500" cy="276" r="5"/>
+    <circle class="dot" style="animation-delay:2.1s" cx="720" cy="252" r="5"/>
+    <circle class="dot" style="animation-delay:2.7s" cx="940" cy="196" r="5"/>
+    <circle class="dot" style="animation-delay:3.3s" cx="1010" cy="150" r="7" fill="#F7C15C"/>
+  </g>
+  <text class="meta" x="60" y="62">// harare, zimbabwe</text>
+  <text class="name" x="60" y="128">Rutendo Simango</text>
+  <text class="role" x="62" y="170">Data scientist  ·  Machine learning  ·  Software developer</text>
+</svg>

@@ -1,211 +1,134 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1A0B3B,45:6D28D9,100:06B6D4&text=Rutendo%20Simango&fontColor=ffffff&fontSize=54&fontAlignY=34&desc=Building%20intelligent%20systems%20where%20data%2C%20AI%20and%20software%20meet&descSize=17&descAlignY=53&animation=fadeIn" alt="Rutendo Simango: building intelligent systems where data, AI and software meet" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=06B6D4&center=true&vCenter=true&width=780&lines=Data+Scientist;Machine+Learning+Engineer;Full-Stack+Software+Developer;Plain-language+results%2C+honest+metrics" alt="Data Scientist, Machine Learning Engineer, Full-Stack Software Developer" />
+<img src="assets/header.svg" alt="Rutendo Simango: data scientist, machine learning engineer and software developer from Harare, Zimbabwe" width="100%" />
 
 <br />
 
-![Based](https://img.shields.io/badge/Based-Harare,_Zimbabwe-FF3D7F?style=for-the-badge&labelColor=1A0B3B)
-![Degree](https://img.shields.io/badge/BSc_Hons-Data_Science-7B2FF7?style=for-the-badge&labelColor=1A0B3B)
-![Experience](https://img.shields.io/badge/Experience-3%2B_Years-06B6D4?style=for-the-badge&labelColor=1A0B3B)
-![Focus](https://img.shields.io/badge/Focus-Data_%C2%B7_ML_%C2%B7_Full--Stack-00B87C?style=for-the-badge&labelColor=1A0B3B)
-
-**[👩‍💻 About](#-about-me)** · **[🛠 What I do](#-what-i-do)** · **[🚀 Projects](#-featured-projects)** · **[🧰 Stack](#-tech-stack)** · **[📞 Find me](#-find-me)**
+**[Selected work](#selected-work)** &nbsp;·&nbsp; **[Toolbelt](#toolbelt)** &nbsp;·&nbsp; **[How I work](#how-i-work)** &nbsp;·&nbsp; **[Say hello](#say-hello)**
 
 </div>
 
 <br />
 
-> I'm a **data scientist and software developer from Harare, Zimbabwe**. I build web applications, machine learning models and analytics dashboards, from the data pipeline to the screen a person actually uses, and I explain the results in plain language. I read the numbers critically and say so in my READMEs when a score is flattering, a dataset is easy or a feature is only a prototype.
-
-<br />
-
-## 👩‍💻 About me
-
-- 🎓 **BSc (Hons) Data Science**, University of Zimbabwe
-- 💼 I started as a **data analyst**, then moved into building production software
-- 🔬 I like problems where the data is messy and the answer has to be explained to someone non-technical
-- 🌍 My projects use Southern African data where I can: wildlife, food prices, agriculture
-
-<br />
-
-## 🛠 What I do
-
-```mermaid
-flowchart TD
-    ME(["RUTENDO SIMANGO"])
-
-    ME --> D["Data and Analytics"]
-    ME --> M["Machine Learning"]
-    ME --> S["Software Engineering"]
-
-    D --> D1["Validated pipelines"]
-    D --> D2["Dashboards"]
-    M --> M1["Vision models"]
-    M --> M2["Honest evaluation"]
-    S --> S1["APIs and web apps"]
-    S --> S2["Access control and workflows"]
-
-    classDef core fill:#1A0B3B,stroke:#06B6D4,stroke-width:3px,color:#FFFFFF
-    classDef data fill:#0057FF,stroke:#0057FF,color:#FFFFFF
-    classDef ml   fill:#7B2FF7,stroke:#7B2FF7,color:#FFFFFF
-    classDef soft fill:#FF3D7F,stroke:#FF3D7F,color:#FFFFFF
-    classDef leaf fill:#241447,stroke:#6D4FB5,color:#E6DDF7
-
-    class ME core
-    class D data
-    class M ml
-    class S soft
-    class D1,D2,M1,M2,S1,S2 leaf
+```python
+rutendo = {
+    "role":       "Data scientist and software developer",
+    "based_in":   "Harare, Zimbabwe",
+    "degree":     "BSc (Hons) Data Science, University of Zimbabwe",
+    "started_as": "data analyst",
+    "builds":     ["APIs", "dashboards", "vision models"],
+    "data_from":  ["wildlife", "food prices", "agriculture"],
+    "principle":  "say how far a result can be trusted",
+}
 ```
 
-<br />
+<img src="assets/stats.svg" alt="1.44 million food-price records validated, 129 thousand camera-trap sequences triaged, 20.6 thousand leaf images in 15 conditions, 568 thousand card transactions compared" width="100%" />
 
-### ![Data](https://img.shields.io/badge/01-Data_%26_Analytics-0057FF?style=for-the-badge&labelColor=1A0B3B)
+<img src="assets/divider.svg" alt="" width="100%" />
 
-Turning raw records into something a decision-maker can read.
+## Selected work
 
-* 📥 **Validated data pipelines**: imports with quality reports, not silent failures
-* 📊 **Dashboards and reports** in Power BI and Excel, with the business question first
-* 🧮 **SQL analysis** of customers, sales and seasonality
-
-![SQL](https://img.shields.io/badge/SQL-0057FF?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-0057FF?style=flat-square)
-
-<br />
-
-### ![ML](https://img.shields.io/badge/02-Machine_Learning-7B2FF7?style=for-the-badge&labelColor=1A0B3B)
-
-Models I can explain, with results I can defend.
-
-* 👁 **Computer vision**: a custom CNN for leaf diseases and fine-grained recognition of lookalike wildlife species
-* ⚖️ **Honest evaluation**: held-out test sets, calibration, and a clear note when a dataset is too easy
-* 🧩 **Prediction models** for fraud and player value, with limitations stated
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
-
-<br />
-
-### ![Software](https://img.shields.io/badge/03-Software_Engineering-FF3D7F?style=for-the-badge&labelColor=1A0B3B)
-
-Full-stack applications that other people can use.
-
-* ⚙️ **APIs and back ends** in FastAPI and Flask, backed by PostgreSQL
-* 🖥 **Front ends** in React and Next.js with TypeScript and Tailwind
-* 🔐 **Role-based access, workflow state machines and anomaly detection** in an operations platform
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-<br />
-
-## 🚀 Featured Projects
+Six projects, from raw data to a screen someone can use. Each repository lists what it does well and where it falls short.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="40%" valign="top"><a href="https://github.com/Rutendof/Nexora"><img src="assets/nexora.png" alt="Nexora operations dashboard" /></a></td>
+<td width="60%" valign="top">
 
-<a href="https://github.com/Rutendof/Nexora"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/nexora.png" alt="Nexora dashboard" /></a>
+### [Nexora](https://github.com/Rutendof/Nexora) &nbsp;·&nbsp; [live demo](https://nexora-one-khaki.vercel.app)
+Requests arrive, get triaged, routed and assigned, and the numbers flag themselves when they move. Role-based access, a real workflow state machine and anomaly detection.
 
-**[Nexora](https://github.com/Rutendof/Nexora)** · [live demo](https://nexora-one-khaki.vercel.app)<br />
-An operations platform that triages, routes and assigns requests the moment they arrive, with role-based access, a workflow state machine and anomaly detection.<br />
-`FastAPI` `PostgreSQL` `Next.js`
+`FastAPI` `PostgreSQL` `Next.js` `TypeScript`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="40%" valign="top"><a href="https://github.com/Rutendof/marketlens"><img src="assets/marketlens.png" alt="MarketLens food price overview" /></a></td>
+<td width="60%" valign="top">
 
-<a href="https://github.com/Rutendof/marketlens"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/marketlens.png" alt="MarketLens overview" /></a>
+### [MarketLens](https://github.com/Rutendof/marketlens)
+Food prices from public FAOSTAT and WFP data. 886,061 and 555,050 records are imported with validation and quality reports, then served through an API to an analysis dashboard.
 
-**[MarketLens](https://github.com/Rutendof/marketlens)**<br />
-A food-price platform: validated imports of 886,061 FAOSTAT and 555,050 WFP price records, quality reports, a price-history API and an analysis dashboard.<br />
 `FastAPI` `PostgreSQL` `Next.js` `Power BI`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="40%" valign="top"><a href="https://github.com/Rutendof/faunavision"><img src="assets/faunavision.png" alt="Infrared camera-trap photo of a rhinoceros" /></a></td>
+<td width="60%" valign="top">
 
-<a href="https://github.com/Rutendof/faunavision"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/faunavision.png" alt="FaunaVision camera-trap frame" /></a>
+### [FaunaVision](https://github.com/Rutendof/faunavision)
+Is it a white rhino or a black rhino? Fine-grained recognition of lookalike Southern African species from camera-trap photos, with a detector that drops empty frames first. The README shows where the model still struggles.
 
-**[FaunaVision](https://github.com/Rutendof/faunavision)**<br />
-Fine-grained recognition of lookalike Southern African species from camera-trap photos, with explanations of why one species and not its nearest lookalike.<br />
 `PyTorch` `ONNX` `FastAPI`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="40%" valign="top"><a href="https://github.com/Rutendof/Inventory-Management-system"><img src="assets/inventory.png" alt="Inventory dashboard with revenue, profit and stock alerts" /></a></td>
+<td width="60%" valign="top">
 
-<a href="https://github.com/Rutendof/Inventory-Management-system"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/inventory.png" alt="Inventory dashboard" /></a>
+### [Inventory Management System](https://github.com/Rutendof/Inventory-Management-system)
+Products, CSV bulk import, low-stock alerts and live profit tracking in one dashboard.
 
-**[Inventory Management System](https://github.com/Rutendof/Inventory-Management-system)**<br />
-A full-stack inventory app with CSV bulk import, stock alerts and live profit tracking.<br />
 `FastAPI` `React` `pandas`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="40%" valign="top"><a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="assets/fraud.png" alt="Credit card fraud detection web form" /></a></td>
+<td width="60%" valign="top">
 
-<a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/fraud.png" alt="Fraud detection web form" /></a>
+### [Credit Card Fraud Detection](https://github.com/Rutendof/Credit-Card-Fraud-Detection)
+Four classifiers compared on 568,630 transactions, with a Flask form and a Power BI report. The write-up is upfront that this dataset is balanced and therefore easy.
 
-**[Credit Card Fraud Detection](https://github.com/Rutendof/Credit-Card-Fraud-Detection)**<br />
-Four classifiers compared on 568,630 transactions, with a Flask form and a Power BI report. The README is upfront that the dataset is balanced and easy.<br />
-`scikit-learn` `XGBoost` `Flask`
+`scikit-learn` `XGBoost` `Flask` `Power BI`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="40%" valign="top"><a href="https://github.com/Rutendof/Customer-Analysis"><img src="assets/customer.png" alt="Power BI dashboard of customer purchases" /></a></td>
+<td width="60%" valign="top">
 
-<a href="https://github.com/Rutendof/Customer-Analysis"><img src="https://raw.githubusercontent.com/Rutendof/Rutendof/main/assets/customer.png" alt="Customer analysis Power BI dashboard" /></a>
+### [Customer Purchase Analysis](https://github.com/Rutendof/Customer-Analysis)
+SQL questions about a music store's customers, genres, seasons and revenue by country, answered and visualised in Power BI.
 
-**[Customer Purchase Analysis](https://github.com/Rutendof/Customer-Analysis)**<br />
-SQL analysis of a music store's customers, genres and revenue by country, visualised in Power BI.<br />
 `MySQL` `Power BI`
 
 </td>
 </tr>
 </table>
 
-<br />
+<img src="assets/divider.svg" alt="" width="100%" />
 
-## 🧰 Tech Stack
+## Toolbelt
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Python · TypeScript · JavaScript · SQL |
-| **Back end** | FastAPI · Flask · SQLAlchemy · PostgreSQL · MySQL |
-| **Front end** | React · Next.js · Tailwind CSS |
-| **Data & ML** | pandas · scikit-learn · XGBoost · TensorFlow · PyTorch · Power BI |
-| **Practice** | Git · pull requests · automated tests · Docker |
+| | |
+|:--|:--|
+| **Languages** | <kbd>Python</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>SQL</kbd> |
+| **Data and BI** | <kbd>pandas</kbd> <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Excel</kbd> <kbd>MySQL</kbd> <kbd>PostgreSQL</kbd> |
+| **Machine learning** | <kbd>scikit-learn</kbd> <kbd>XGBoost</kbd> <kbd>TensorFlow</kbd> <kbd>PyTorch</kbd> <kbd>ONNX</kbd> |
+| **Back end** | <kbd>FastAPI</kbd> <kbd>Flask</kbd> <kbd>SQLAlchemy</kbd> |
+| **Front end** | <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind CSS</kbd> |
+| **Practice** | <kbd>Git</kbd> <kbd>pull requests</kbd> <kbd>automated tests</kbd> <kbd>Docker</kbd> |
 
-<br />
+<img src="assets/divider.svg" alt="" width="100%" />
 
-## 🤝 How I work
+## How I work
 
-* ✅ **Every README states its limitations.** Easy datasets, small samples and prototypes are labelled as such.
-* 🧪 **Held-out evaluation first**, headline numbers second.
-* 🗣 **Plain-language summaries** alongside the technical detail.
-* 🔁 **Small, reviewed changes** through pull requests.
+1. **Test on data the model has not seen**, then quote the headline number.
+2. **Write the limits down.** Easy datasets, small samples and prototypes are labelled as such in each README.
+3. **Explain it plainly** first, with the technical detail underneath.
+4. **Ship in small, reviewed changes.**
 
-<br />
+<img src="assets/divider.svg" alt="" width="100%" />
 
-## 📞 Find me
+## Say hello
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-rutendo--simango--portfolio.vercel.app-6D28D9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1A0B3B)](https://rutendo-simango-portfolio.vercel.app/)
+**[rutendo-simango-portfolio.vercel.app](https://rutendo-simango-portfolio.vercel.app/)**
 
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1A0B3B,45:6D28D9,100:06B6D4&section=footer" alt="" />
+<img src="assets/footer.svg" alt="" width="100%" />
 
 </div>
