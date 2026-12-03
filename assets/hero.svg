@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Rutendo Simango: data scientist, machine learning engineer and software developer, Harare, Zimbabwe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#1A1446"/></linearGradient>
+    <linearGradient id="nm" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+    <linearGradient id="spark" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#A855F7"/><stop offset="1" stop-color="#F43F5E"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" opacity="0.13"/></pattern>
+    <clipPath id="card"><rect x="866" y="58" width="352" height="204" rx="22"/></clipPath>
+    <style>
+      .name{font:800 68px 'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#nm);letter-spacing:-1.5px}
+      .role{font:500 24px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#CBD5E1}
+      .pill{font:600 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#F8FAFC}
+      .loc{font:500 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#94A3B8;letter-spacing:1.5px}
+      .mono{font:500 13px Consolas,'Courier New',monospace;fill:#94A3B8}
+      .num{font:700 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#FFFFFF}
+      .lab{font:500 11px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#94A3B8;letter-spacing:1px}
+      .orb1{animation:o1 14s ease-in-out infinite alternate}
+      .orb2{animation:o2 16s ease-in-out infinite alternate}
+      .line{fill:none;stroke:url(#spark);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.6s ease-out .5s forwards}
+      .live{animation:blink 1.8s ease-in-out infinite}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+      @keyframes o1{from{transform:translate(0,0)}to{transform:translate(80px,30px)}}
+      @keyframes o2{from{transform:translate(0,0)}to{transform:translate(-70px,-24px)}}
+    </style>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g filter="url(#blur)">
+    <circle class="orb1" cx="170" cy="60" r="150" fill="#6366F1" opacity="0.55"/>
+    <circle class="orb2" cx="1120" cy="280" r="170" fill="#F43F5E" opacity="0.5"/>
+    <circle class="orb1" cx="700" cy="20" r="110" fill="#22D3EE" opacity="0.3"/>
+  </g>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+
+  <text class="name" x="68" y="130">Rutendo Simango</text>
+  <text class="role" x="72" y="176">Data scientist  ·  ML engineer  ·  Software developer</text>
+
+  <g transform="translate(72 208)">
+    <rect width="92" height="34" rx="17" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.6"/>
+    <circle cx="20" cy="17" r="5" fill="#22D3EE"/><text class="pill" x="34" y="22">Data</text>
+    <rect x="104" width="172" height="34" rx="17" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7" stroke-opacity="0.65"/>
+    <circle cx="124" cy="17" r="5" fill="#A855F7"/><text class="pill" x="138" y="22">Machine learning</text>
+    <rect x="288" width="122" height="34" rx="17" fill="#F43F5E" fill-opacity="0.16" stroke="#F43F5E" stroke-opacity="0.6"/>
+    <circle cx="308" cy="17" r="5" fill="#F43F5E"/><text class="pill" x="322" y="22">Software</text>
+  </g>
+  <text class="loc" x="74" y="278">HARARE, ZIMBABWE</text>
+
+  <!-- glass dashboard card -->
+  <rect x="866" y="58" width="352" height="204" rx="22" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <g clip-path="url(#card)">
+    <circle cx="892" cy="84" r="5" fill="#F43F5E"/><circle cx="910" cy="84" r="5" fill="#FBBF24"/><circle cx="928" cy="84" r="5" fill="#22D3EE"/>
+    <text class="mono" x="1048" y="89">pipeline</text>
+    <circle class="live" cx="1112" cy="85" r="4" fill="#4ADE80"/><text class="mono" x="1122" y="89">running</text>
+    <polyline class="line" points="888,196 930,184 972,190 1014,160 1056,168 1098,132 1140,140 1182,104 1204,96"/>
+    <line x1="888" y1="206" x2="1198" y2="206" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text class="num" x="890" y="236">1.44M</text><text class="lab" x="890" y="250">PRICE RECORDS</text>
+    <text class="num" x="1000" y="236">129K</text><text class="lab" x="1000" y="250">TRAP SEQUENCES</text>
+    <text class="num" x="1112" y="236">20.6K</text><text class="lab" x="1112" y="250">LEAF IMAGES</text>
+  </g>
+</svg>

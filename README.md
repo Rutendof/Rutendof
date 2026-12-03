@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&height=250&color=0:4F46E5,50:A855F7,100:F43F5E&text=Rutendo%20Simango&fontColor=FFFFFF&fontSize=58&fontAlignY=36&desc=From%20raw%20records%20to%20a%20screen%20people%20can%20use&descSize=20&descAlignY=58&animation=fadeIn" alt="Rutendo Simango: from raw records to a screen people can use" />
+<img src="assets/hero.svg" alt="Rutendo Simango: data scientist, ML engineer and software developer, Harare, Zimbabwe" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=8B5CF6&center=true&vCenter=true&width=820&lines=Turning+messy+data+into+decisions;Training+models+and+testing+them+honestly;Shipping+APIs%2C+dashboards+and+web+apps;Southern+African+data%2C+built+in+Harare" alt="Turning messy data into decisions. Training models and testing them honestly. Shipping APIs, dashboards and web apps." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1100&color=8B5CF6&center=true&vCenter=true&width=820&lines=Data+Scientist;Machine+Learning+Engineer;Full-Stack+Software+Developer;Based+in+Harare%2C+Zimbabwe" alt="Data Scientist, Machine Learning Engineer, Full-Stack Software Developer" />
 
 <br />
 
@@ -21,7 +21,7 @@
 > [!NOTE]
 > I'm **Rutendo Simango**, a **data scientist and software developer** from **Harare, Zimbabwe**. I build the whole chain: the data pipeline, the model, the API and the screen a person actually uses. I started as a data analyst, I like working with Southern African data, and every project I publish says plainly where it falls short.
 
-<br />
+<img src="assets/rule.svg" alt="" width="100%" />
 
 ## 🧭 The Pipeline
 
@@ -95,7 +95,7 @@ Software that other people can open and use.
 ![TypeScript](https://img.shields.io/badge/TypeScript-F43F5E?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F43F5E?style=flat-square&logo=postgresql&logoColor=white)
 
-<br />
+<img src="assets/rule.svg" alt="" width="100%" />
 
 ## 🚀 Featured Projects
 
@@ -162,7 +162,7 @@ SQL questions about a music store's customers, genres and revenue by country, an
 </tr>
 </table>
 
-<br />
+<img src="assets/rule.svg" alt="" width="100%" />
 
 ## 🛤 The Journey
 
@@ -182,33 +182,84 @@ flowchart LR
     class Y4 d
 ```
 
-<br />
+<img src="assets/rule.svg" alt="" width="100%" />
 
 ## 🧰 Toolbelt
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | Python · TypeScript · JavaScript · SQL |
-| **Back end** | FastAPI · Flask · SQLAlchemy · PostgreSQL · MySQL |
-| **Front end** | React · Next.js · Tailwind CSS |
-| **Data & ML** | pandas · scikit-learn · XGBoost · TensorFlow · PyTorch · Power BI |
-| **Practice** | Git · pull requests · automated tests · Docker |
+**Languages**<br />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<br />
+**Back end and data stores**<br />
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Front end**<br />
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Data and machine learning**<br />
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Practice**<br />
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Pull requests](https://img.shields.io/badge/Pull_Requests-8B5CF6?style=for-the-badge)
+![Automated tests](https://img.shields.io/badge/Automated_Tests-22C55E?style=for-the-badge)
+
+<img src="assets/rule.svg" alt="" width="100%" />
 
 ## 🤝 How I Work
 
-* ✅ **Every README states its limits.** Easy datasets, small samples and prototypes are labelled as such.
-* 🧪 **Held-out results first**, headline numbers second.
-* 🗣 **Plain language** up front, technical detail underneath.
-* 🔁 **Small, reviewed changes** through pull requests.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+**✅ Limits, in writing**<br />
+Every README says where the project falls short: easy datasets, small samples, prototypes.
+
+</td>
+<td width="50%" valign="top">
+
+**🧪 Held-out results first**<br />
+Models are tested on data they have not seen, and that is the number I quote.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🗣 Plain language up front**<br />
+A non-technical reader should understand the summary before the detail begins.
+
+</td>
+<td width="50%" valign="top">
+
+**🔁 Small, reviewed changes**<br />
+Work goes through pull requests, in pieces that are easy to read.
+
+</td>
+</tr>
+</table>
+
+
+<img src="assets/rule.svg" alt="" width="100%" />
 
 ## 📞 Get in Touch
 
 <div align="center">
 
+[![Repositories](https://img.shields.io/badge/GitHub-All_repositories-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rutendof?tab=repositories) &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-rutendo--simango--portfolio.vercel.app-F43F5E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0F172A)](https://rutendo-simango-portfolio.vercel.app/)
 
 <br />
