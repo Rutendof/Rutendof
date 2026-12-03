@@ -161,6 +161,6 @@
 
 <br />
 
-<img src="assets/footer.svg" alt="" width="100%" />
+<img src="assets/end-notes.svg" alt="" width="100%" />
 
 </div>
