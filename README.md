@@ -24,26 +24,41 @@
 
 ## 🧭 The Pipeline
 
-Every project I build follows the same path, and each stage has a project that shows it.
+Everything grows from raw data. Each branch is a stage of the pipeline, and the leaves are the projects that show it.
 
 ```mermaid
-flowchart LR
-    A["RAW DATA<br/>food prices · camera traps<br/>card transactions"] --> B["VALIDATE<br/>and clean<br/><i>MarketLens</i>"]
-    B --> C["MODEL<br/>and evaluate<br/><i>FaunaVision · AgriVision<br/>Fraud Detection</i>"]
-    C --> D["SERVE<br/>APIs and inference<br/><i>FastAPI · Flask · ONNX</i>"]
-    D --> E["INTERFACE<br/>dashboards and apps<br/><i>Nexora · Inventory</i>"]
+flowchart TD
+    ROOT(["RAW DATA<br/>prices · camera traps · transactions"])
 
-    classDef raw   fill:#0F172A,stroke:#FBBF24,stroke-width:2px,color:#F8FAFC
-    classDef val   fill:#22D3EE,stroke:#22D3EE,color:#0F172A
-    classDef mod   fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
-    classDef srv   fill:#FBBF24,stroke:#FBBF24,color:#0F172A
-    classDef ui    fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
+    ROOT --> V["VALIDATE<br/>and clean"]
+    ROOT --> M["MODEL<br/>and evaluate"]
+    ROOT --> S["SERVE<br/>APIs and inference"]
+    ROOT --> I["INTERFACE<br/>dashboards and apps"]
 
-    class A raw
-    class B val
-    class C mod
-    class D srv
-    class E ui
+    V --> V1["MarketLens"]
+    V --> V2["Customer Analysis"]
+    M --> M1["FaunaVision"]
+    M --> M2["AgriVision"]
+    M --> M3["Fraud Detection"]
+    S --> S1["FastAPI"]
+    S --> S2["Flask"]
+    S --> S3["ONNX"]
+    I --> I1["Nexora"]
+    I --> I2["Inventory System"]
+
+    classDef root fill:#0F172A,stroke:#FBBF24,stroke-width:3px,color:#F8FAFC
+    classDef val  fill:#22D3EE,stroke:#22D3EE,color:#0F172A
+    classDef mod  fill:#8B5CF6,stroke:#8B5CF6,color:#FFFFFF
+    classDef srv  fill:#FBBF24,stroke:#FBBF24,color:#0F172A
+    classDef ui   fill:#F43F5E,stroke:#F43F5E,color:#FFFFFF
+    classDef leaf fill:#1E293B,stroke:#475569,color:#E2E8F0
+
+    class ROOT root
+    class V val
+    class M mod
+    class S srv
+    class I ui
+    class V1,V2,M1,M2,M3,S1,S2,S3,I1,I2 leaf
 ```
 
 <br />
