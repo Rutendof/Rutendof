@@ -177,6 +177,12 @@ SQL questions about a music store's customers, genres and revenue by country, an
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/Rutendof/tree-species-detection"><img src="assets/treespecies.png" alt="Tree Species Detection app showing a species outlook map" /></a>
+
+**[Tree Species Detection](https://github.com/Rutendof/tree-species-detection)** · [live demo](https://tree-species-detection.vercel.app)<br />
+Identifies 20 Southern African trees from a leaf or bark photo and shows which will still thrive at any point on a map in 2050.<br />
+![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/Python_·_React-0F172A?style=flat-square)
+
 </td>
 </tr>
 </table>
