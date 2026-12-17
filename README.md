@@ -108,6 +108,15 @@ Software that other people can open and use.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://rutendo-simango-portfolio.vercel.app/case-study/19"><img src="assets/nzira.png" alt="Nzira console: eight learned lines and 27 stops, with route questions answered by text" /></a>
+
+**[Nzira](https://rutendo-simango-portfolio.vercel.app/case-study/19)** · private repository<br />
+Learns a minibus network from phone GPS traces alone: lines, stops, ride times and a text-message journey planner. Built and scored on simulated data, where it finds 27 of 27 stops.<br />
+![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_NumPy-0F172A?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/Rutendof/Nexora"><img src="assets/nexora.png" alt="Nexora operations dashboard" /></a>
 
 **[Nexora](https://github.com/Rutendof/Nexora)** · [live demo](https://nexora-one-khaki.vercel.app)<br />
@@ -115,6 +124,8 @@ Requests are triaged, routed and assigned as they arrive, with role-based access
 ![Stage](https://img.shields.io/badge/Stage-Interface-F43F5E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_Next.js-0F172A?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Rutendof/marketlens"><img src="assets/marketlens.png" alt="MarketLens food price overview" /></a>
@@ -124,8 +135,6 @@ Food prices from FAOSTAT and WFP: 886,061 and 555,050 records validated, with qu
 ![Stage](https://img.shields.io/badge/Stage-Validate-0891B2?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_PostgreSQL-0F172A?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Rutendof/faunavision"><img src="assets/faunavision.png" alt="Infrared camera-trap photo of a rhinoceros" /></a>
@@ -135,6 +144,8 @@ Telling lookalike wildlife species apart from camera-trap photos, tested on rese
 ![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/PyTorch_·_ONNX-0F172A?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Rutendof/Inventory-Management-system"><img src="assets/inventory.png" alt="Inventory dashboard with revenue, profit and stock alerts" /></a>
@@ -144,8 +155,6 @@ Products, CSV bulk import, low-stock alerts and live profit tracking in one dash
 ![Stage](https://img.shields.io/badge/Stage-Interface-F43F5E?style=flat-square) ![Stack](https://img.shields.io/badge/FastAPI_·_React-0F172A?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Rutendof/Credit-Card-Fraud-Detection"><img src="assets/fraud.png" alt="Credit card fraud detection web form" /></a>
@@ -155,6 +164,8 @@ Four classifiers compared on 568,630 transactions, with a web form and a Power B
 ![Stage](https://img.shields.io/badge/Stage-Model-8B5CF6?style=flat-square) ![Stack](https://img.shields.io/badge/scikit--learn_·_Flask-0F172A?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/Rutendof/Customer-Analysis"><img src="assets/customer.png" alt="Power BI dashboard of customer purchases" /></a>
@@ -162,6 +173,9 @@ Four classifiers compared on 568,630 transactions, with a web form and a Power B
 **[Customer Purchase Analysis](https://github.com/Rutendof/Customer-Analysis)**<br />
 SQL questions about a music store's customers, genres and revenue by country, answered in Power BI.<br />
 ![Stage](https://img.shields.io/badge/Stage-Validate-0891B2?style=flat-square) ![Stack](https://img.shields.io/badge/MySQL_·_Power_BI-0F172A?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
